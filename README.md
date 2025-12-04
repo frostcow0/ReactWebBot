@@ -5,6 +5,11 @@ https://ollama.com/library/qwen3-coder
 19GB (not used)
 
 
+Fun prompt to try once there's a developed front end: `curl.exe -X POST "http://localhost:8000/generate-component" -H "Content-Type: application/json" -d '{\"description\": \"Do you have any movie recommendations? I want a comedy from the 2000s. I also think that The Hangover is the worst movie ever made.\"}'`
+
+- Note that any `curl.exe` commands are intended to be run from PowerShell on Windows. Everything else is using the Command Prompt on Windows.
+- No development or testing has been done on a non-Windows machine.
+
 Environment
 1. `pip install uv`
 2. CD to folder for project
@@ -19,7 +24,6 @@ Environment
 
 10. Test with `[http://](http://127.0.0.1:8000/health)`
 
-11. `url.exe -X POST "http://localhost:8000/chat" -H "Content-Type: application/json" -d '{\"message\": \"Hello from curl!\"}'`
+11. `curl.exe -X POST "http://localhost:8000/chat" -H "Content-Type: application/json" -d '{\"message\": \"Hello from curl!\"}'`
 
 12. Now we're adding DSPy - `uv add dspy-ai`
-
